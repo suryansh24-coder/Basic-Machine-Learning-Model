@@ -212,11 +212,6 @@ from sklearn.model_selection import train_test_split
 
 ✔ Machine Learning Basics
 
----
-
-# 📜 License
-
-This project is licensed under the MIT License.
 
 ---
 
